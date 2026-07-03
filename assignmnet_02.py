@@ -1,6 +1,5 @@
-# ============================================================
-#   CLASS 2 — HOMEWORK QUESTIONS
 #   Dictionaries, Input & String Handling
+#   CLASS 2 — HOMEWORK QUESTIONS
 #   Total Questions: 10
 # ============================================================
 #   Instructions:
